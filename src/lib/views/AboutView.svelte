@@ -35,6 +35,10 @@
 </Hero>
 
 <main id="main">
+	<!-- The story (Markdown body): `### *2020* Title` headings become a timeline. -->
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{#if page.bodyHtml}<section class="tnl-section"><div class="tnl-container"><div class="l-prose tnl-story">{@html page.bodyHtml}</div></div></section>{/if}
+
 	{#if b.pillars?.length}
 		<section class="tnl-section" data-theme="olive">
 			<div class="tnl-container l-split">
@@ -46,9 +50,6 @@
 			</div>
 		</section>
 	{/if}
-
-	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-	{#if page.bodyHtml}<section class="tnl-section"><div class="tnl-container l-prose">{@html page.bodyHtml}</div></section>{/if}
 
 	{#if c.stats.length}
 		<section class="tnl-section">

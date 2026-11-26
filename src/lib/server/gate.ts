@@ -1,13 +1,25 @@
 /**
- * HTTP Basic gate in front of /admin (docs/cms-plan/05-cms.md). An anonymous request gets a
- * plain-text 401 with no branding, so a *.workers.dev URL never shows a login form to crawlers
- * (the Safe Browsing lesson from One Man Agency). Empty credentials = gate off (local dev only).
+ * Unlock-link gate in front of /admin (docs/cms-plan/05-cms.md). Opening
+ * /admin/unlock?k=<ADMIN_UNLOCK_KEY> sets a cookie; without it every /admin request gets a plain
+ * 404 with no branding, so a *.workers.dev URL never shows a login form to crawlers (the Safe
+ * Browsing lesson from One Man Agency). The cookie holds an HMAC of the key, not the key itself:
+ * rotating the key locks every browser out again.
  */
-export function gateEnabled(user: string | undefined, password: string | undefined): boolean {
-	return !!user && !!password;
+export const GATE_COOKIE = 'tnl_gate';
+export const UNLOCK_PATH = '/admin/unlock';
+export const GATE_MAX_AGE_DAYS = 180;
+/** Shorter keys are refused, so the gate is never protected by a guessable value. */
+export const MIN_KEY_LENGTH = 32;
+
+export type GateMode = 'off' | 'on' | 'closed';
+
+/** Empty key = gate off, in `npm run dev` only. Deployed without a usable key, /admin stays closed. */
+export function gateMode(key: string | undefined, dev: boolean): GateMode {
+	if (key && key.length >= MIN_KEY_LENGTH) return 'on';
+	return !key && dev ? 'off' : 'closed';
 }
 
-function timingSafeEqual(a: string, b: string): boolean {
+export function timingSafeEqual(a: string, b: string): boolean {
 	const ea = new TextEncoder().encode(a);
 	const eb = new TextEncoder().encode(b);
 	let diff = ea.length ^ eb.length;
@@ -15,27 +27,38 @@ function timingSafeEqual(a: string, b: string): boolean {
 	return diff === 0;
 }
 
-export function checkBasicAuth(header: string | null, user: string, password: string): boolean {
-	if (!header?.startsWith('Basic ')) return false;
-	let decoded: string;
-	try {
-		decoded = atob(header.slice(6).trim());
-	} catch {
-		return false;
-	}
-	const i = decoded.indexOf(':');
-	if (i < 0) return false;
-	// Compare both parts, always, so timing does not reveal which one was wrong.
-	const okUser = timingSafeEqual(decoded.slice(0, i), user);
-	const okPass = timingSafeEqual(decoded.slice(i + 1), password);
-	return okUser && okPass;
+/** The cookie value for a key: HMAC-SHA256(key, "tnl-admin-gate-v1"), base64url. */
+export async function gateToken(key: string): Promise<string> {
+	const enc = new TextEncoder();
+	const k = await crypto.subtle.importKey('raw', enc.encode(key), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+	const sig = new Uint8Array(await crypto.subtle.sign('HMAC', k, enc.encode('tnl-admin-gate-v1')));
+	return btoa(String.fromCharCode(...sig)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
-export function unauthorized(): Response {
-	return new Response('Unauthorized', {
-		status: 401,
+export async function hasValidCookie(cookie: string | undefined, key: string): Promise<boolean> {
+	return !!cookie && timingSafeEqual(cookie, await gateToken(key));
+}
+
+/** Sets the cookie and sends the browser on to /admin, dropping the key from the address bar. */
+export async function unlockResponse(key: string, secure: boolean): Promise<Response> {
+	const cookie = [
+		`${GATE_COOKIE}=${await gateToken(key)}`,
+		'Path=/admin',
+		`Max-Age=${GATE_MAX_AGE_DAYS * 24 * 60 * 60}`,
+		'HttpOnly',
+		'SameSite=Lax',
+		...(secure ? ['Secure'] : [])
+	].join('; ');
+	return new Response(null, {
+		status: 303,
+		headers: { location: '/admin', 'set-cookie': cookie, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer' }
+	});
+}
+
+export function notFound(): Response {
+	return new Response('Not Found', {
+		status: 404,
 		headers: {
-			'www-authenticate': 'Basic realm="Restricted", charset="UTF-8"',
 			'content-type': 'text/plain; charset=utf-8',
 			'cache-control': 'no-store',
 			'x-robots-tag': 'noindex, nofollow'

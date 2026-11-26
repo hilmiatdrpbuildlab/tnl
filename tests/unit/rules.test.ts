@@ -5,7 +5,7 @@ import { reorder } from '../../src/lib/server/cms/order';
 import { csvCell } from '../../src/lib/server/cms/csv';
 import { headerSafe, isHoneypotFilled, notificationMail, parseSubmission } from '../../src/lib/server/submission';
 import { slide } from '../../src/lib/server/ratelimit';
-import { checkBasicAuth, gateEnabled } from '../../src/lib/server/gate';
+import { gateMode, gateToken, hasValidCookie, unlockResponse } from '../../src/lib/server/gate';
 import { renderMarkdown, safeHref } from '../../src/lib/markdown';
 import { parseBlocks } from '../../src/lib/blocks';
 import { projectSchema, reviewSchema, settingsSchema } from '../../src/lib/server/cms/validators';
@@ -80,17 +80,25 @@ describe('rate limit window', () => {
 	});
 });
 
-describe('Basic gate', () => {
-	const hdr = (u: string, p: string) => 'Basic ' + btoa(`${u}:${p}`);
-	it('checks both parts', () => {
-		expect(checkBasicAuth(hdr('tnl', 's3cret:x'), 'tnl', 's3cret:x')).toBe(true);
-		expect(checkBasicAuth(hdr('tnl', 'wrong'), 'tnl', 's3cret:x')).toBe(false);
-		expect(checkBasicAuth(null, 'tnl', 'x')).toBe(false);
-		expect(checkBasicAuth('Basic !!!', 'tnl', 'x')).toBe(false);
+describe('Unlock gate', () => {
+	const key = 'k'.repeat(40);
+	it('accepts only the cookie made from the current key', async () => {
+		expect(await hasValidCookie(await gateToken(key), key)).toBe(true);
+		expect(await hasValidCookie(await gateToken('x'.repeat(40)), key)).toBe(false);
+		expect(await hasValidCookie(key, key)).toBe(false); // the key itself is not the cookie
+		expect(await hasValidCookie(undefined, key)).toBe(false);
 	});
-	it('is off without credentials (local only)', () => {
-		expect(gateEnabled('', '')).toBe(false);
-		expect(gateEnabled('a', 'b')).toBe(true);
+	it('sets an HttpOnly cookie scoped to /admin and drops the key from the URL', async () => {
+		const res = await unlockResponse(key, true);
+		expect(res.status).toBe(303);
+		expect(res.headers.get('location')).toBe('/admin');
+		expect(res.headers.get('set-cookie')).toMatch(/^tnl_gate=[\w-]+; Path=\/admin; .*HttpOnly; SameSite=Lax; Secure$/);
+	});
+	it('is off without a key only in development, and closed with a short key', () => {
+		expect(gateMode('', true)).toBe('off');
+		expect(gateMode(undefined, false)).toBe('closed');
+		expect(gateMode('short', true)).toBe('closed');
+		expect(gateMode(key, false)).toBe('on');
 	});
 });
 

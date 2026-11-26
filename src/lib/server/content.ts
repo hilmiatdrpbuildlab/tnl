@@ -51,6 +51,7 @@ export function layoutData(content: SiteContent, build: BuildInfo = getBuild()):
 		settings: content.settings,
 		services: content.services.map((s) => ({ slug: s.slug, title: s.title })),
 		hasPosts: content.posts.length > 0,
+		hasPrices: content.priceItems.length > 0,
 		siteUrl: build.siteUrl,
 		noindexSite: build.noindex,
 		buildId: build.buildId

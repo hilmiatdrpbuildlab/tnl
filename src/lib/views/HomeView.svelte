@@ -11,7 +11,7 @@
 	import Testimonial from '$lib/components/Testimonial.svelte';
 	import TextLink from '$lib/components/TextLink.svelte';
 	import Icon from '$lib/components/icons/Icon.svelte';
-	import { business, faqPage } from '$lib/schema-org';
+	import { business, faqPage, website } from '$lib/schema-org';
 	import { buildSeo } from '$lib/seo';
 	import type { HomeBlocks } from '$lib/types';
 	import type { ViewCtx } from './context';
@@ -35,7 +35,14 @@
 	);
 </script>
 
-<Seo {meta} jsonLd={[business(c.settings, ctx.layout.siteUrl), faqPage(generalFaqs)]} />
+<Seo
+	{meta}
+	jsonLd={[
+		business(c.settings, ctx.layout.siteUrl, { description: page.intro, image: page.hero?.src, reviews: c.reviews, priceItems: c.priceItems }),
+		website(c.settings, ctx.layout.siteUrl),
+		faqPage(generalFaqs)
+	]}
+/>
 
 <Hero image={page.hero} eyebrow={b.eyebrow} title={b.statement} panelText={b.panelText || page.intro}>
 	{#snippet header()}<HeroHeader {ctx} />{/snippet}

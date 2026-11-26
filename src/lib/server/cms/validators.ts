@@ -152,3 +152,51 @@ export const redirectSchema = z
 
 /** Stats: max 3 published, enforced in the CMS. */
 export const MAX_PUBLISHED_STATS = 3;
+
+const cents = (label: string) => z.number({ error: `Vul ${label} in als bedrag, bijvoorbeeld 12,50.` }).int().min(0).max(100_000_000);
+
+export const priceItemSchema = z
+	.object({
+		serviceId: uuid,
+		label: req('Vul een naam in.', 80),
+		description: z.string().max(200),
+		unit: z.enum(['m2', 'm', 'stuk', 'uur', 'forfait']),
+		unitPriceCents: cents('een prijs'),
+		minQuantity: z.number().int().min(0, 'Minstens 0.').max(100_000),
+		maxQuantity: z.number().int().min(1, 'Minstens 1.').max(100_000),
+		isPublished: z.boolean()
+	})
+	.refine((p) => p.maxQuantity >= p.minQuantity, { path: ['maxQuantity'], message: 'Het maximum moet minstens het minimum zijn.' });
+
+export const calculatorSchema = z.object({
+	vatRate: z.number().refine((v) => [0, 6, 12, 21].includes(v), 'Kies 0, 6, 12 of 21%.'),
+	minimumCents: cents('een minimumprijs'),
+	travelCents: cents('verplaatsingskosten'),
+	marginPercent: z.number().int().min(0, 'Tussen 0 en 50%.').max(50, 'Tussen 0 en 50%.'),
+	intro: z.string().max(600),
+	disclaimer: z.string().max(600)
+});
+
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Kies een datum.').nullable();
+
+export const bookingAdminSchema = z
+	.object({
+		status: z.enum(['requested', 'scheduled', 'done', 'cancelled']),
+		firstName: req('Vul een voornaam in.', 100),
+		lastName: z.string().max(100).nullable(),
+		email: z.email({ error: 'Vul een geldig e-mailadres in.' }).max(200).nullable(),
+		phone: z.string().max(40).nullable(),
+		street: z.string().max(200).nullable(),
+		postcode: z.string().max(10).nullable(),
+		city: z.string().max(100).nullable(),
+		serviceId: uuid,
+		preferredPeriod: z.string().max(100).nullable(),
+		message: z.string().max(3000).nullable(),
+		scheduledStart: isoDate,
+		scheduledEnd: isoDate,
+		finalPriceCents: z.number().int().min(0).max(100_000_000).nullable(),
+		internalNotes: z.string().max(5000)
+	})
+	.refine((b) => b.status !== 'scheduled' || !!b.scheduledStart, { path: ['scheduledStart'], message: 'Een ingeplande opdracht heeft een startdatum nodig.' })
+	.refine((b) => !b.scheduledEnd || !b.scheduledStart || b.scheduledEnd >= b.scheduledStart, { path: ['scheduledEnd'], message: 'De einddatum ligt voor de startdatum.' })
+	.refine((b) => !!b.email || !!b.phone, { path: ['phone'], message: 'Vul een e-mailadres of telefoonnummer in.' });

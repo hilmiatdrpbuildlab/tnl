@@ -49,7 +49,7 @@ The public site (phase 3) needs both the components and the content; the CMS (ph
 
 ## Phase 4: CMS
 
-- [ ] Basic gate, then Better Auth e-mail + password + e-mail OTP; sign-up off; `seed-account` script. Done when an anonymous request to `/admin` gets a bare 401, a wrong code is refused, and after the lockout threshold the account locks.
+- [ ] Unlock-link gate, then Better Auth e-mail + password + e-mail OTP; sign-up off; `seed-account` script. Done when an anonymous request to `/admin` gets a bare 404, a wrong code is refused, and after the lockout threshold the account locks.
 - [ ] Admin layout, Overzicht dashboard, Account. Done when the dashboard counts match the database.
 - [ ] Editors for Pagina's, Diensten, Projecten, Reviews, FAQ, Cijfers, Blog, with preview. Done when every field of every table can be edited, and the preview matches the built page.
 - [ ] Media library, upload flow and deletion rules. Done when replacing a photo deletes the old object from the bucket, a file still in use cannot be deleted, and the sweep removes a file left unused for 24 hours.

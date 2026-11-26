@@ -15,7 +15,7 @@ We are rebuilding tnlgroup.be (TNL Group, garden construction, maintenance and h
 | Hosting | Cloudflare Workers with static assets, built by Workers Builds from GitHub |
 | Plans | Neon Free; the existing Cloudflare Workers Paid plan. No new monthly cost |
 | Backups | Nightly database dump and weekly photo mirror to Cloudflare R2 |
-| CMS access | Direct link `/admin`, HTTP Basic gate, then e-mail + password + one-time code |
+| CMS access | Unlock link `/admin/unlock?k=…` once per browser, then e-mail + password + one-time code |
 | Accounts | One CMS account, for TNL |
 | E-mail | Brevo, for login codes and new-message notifications |
 | Language | Dutch only |
@@ -23,7 +23,7 @@ We are rebuilding tnlgroup.be (TNL Group, garden construction, maintenance and h
 | CMS tools | Submissions inbox, site settings, SEO + redirects |
 | Design | TNL Group design system v2 (`design-system-v2/`): tokens, `tnl.css`, 18 components |
 
-Reference implementation: `DRPBuildLab/one-man-agency cms` (SvelteKit + Supabase + Vercel). Reuse its CMS editors, publish banner, Basic gate and Brevo mail code wherever the swap allows.
+Reference implementation: `DRPBuildLab/one-man-agency cms` (SvelteKit + Supabase + Vercel). Reuse its CMS editors, publish banner, gate and Brevo mail code wherever the swap allows.
 
 ## Contents
 

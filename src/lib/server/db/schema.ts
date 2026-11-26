@@ -237,6 +237,26 @@ export type CompanyJson = {
 	phone: string;
 };
 
+/** Price calculator settings. Amounts in euro cents, excluding VAT. */
+export type CalculatorJson = {
+	vatRate: number;
+	minimumCents: number;
+	travelCents: number;
+	/** The estimate is shown as a range: total minus/plus this percentage. */
+	marginPercent: number;
+	intro: string;
+	disclaimer: string;
+};
+
+export const DEFAULT_CALCULATOR: CalculatorJson = {
+	vatRate: 21,
+	minimumCents: 0,
+	travelCents: 0,
+	marginPercent: 15,
+	intro: '',
+	disclaimer: ''
+};
+
 export const settings = pgTable(
 	'settings',
 	{
@@ -245,6 +265,7 @@ export const settings = pgTable(
 		company: jsonb('company').$type<CompanyJson>().notNull(),
 		socials: jsonb('socials').$type<{ facebook?: string; instagram?: string }>().notNull().default({}),
 		notifyEmail: text('notify_email').notNull(),
+		calculator: jsonb('calculator').$type<CalculatorJson>().notNull().default(DEFAULT_CALCULATOR),
 		/** Deletions since the last live publish, so the banner can count them (timestamps). */
 		pendingDeletions: jsonb('pending_deletions').$type<string[]>().notNull().default([]),
 		...timestamps
@@ -280,9 +301,99 @@ export const submissions = pgTable(
 		message: text('message').notNull(),
 		isRead: boolean('is_read').notNull().default(false),
 		notifiedAt: timestamp('notified_at', { withTimezone: true }),
+		/** Archived messages leave the inbox list but stay searchable and exportable. */
+		archivedAt: timestamp('archived_at', { withTimezone: true }),
 		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow()
 	},
 	(t) => [index('submissions_created_idx').on(t.createdAt)]
+);
+
+export const PRICE_UNITS = ['m2', 'm', 'stuk', 'uur', 'forfait'] as const;
+export type PriceUnit = (typeof PRICE_UNITS)[number];
+
+/** One line of the price calculator, e.g. "Haag snoeien, per lopende meter". Published content. */
+export const priceItems = pgTable(
+	'price_items',
+	{
+		id: uuid('id').primaryKey().defaultRandom(),
+		serviceId: uuid('service_id').references(() => services.id, { onDelete: 'set null' }),
+		label: text('label').notNull(),
+		description: text('description').notNull().default(''),
+		unit: text('unit', { enum: PRICE_UNITS }).notNull().default('m2'),
+		/** Euro cents per unit, excluding VAT. */
+		unitPriceCents: integer('unit_price_cents').notNull(),
+		minQuantity: integer('min_quantity').notNull().default(1),
+		maxQuantity: integer('max_quantity').notNull().default(1000),
+		sortOrder: integer('sort_order').notNull().default(0),
+		isPublished: boolean('is_published').notNull().default(false),
+		...timestamps
+	},
+	(t) => [
+		check('price_items_unit', sql`${t.unit} in ('m2', 'm', 'stuk', 'uur', 'forfait')`),
+		check('price_items_price', sql`${t.unitPriceCents} >= 0`),
+		check('price_items_quantity', sql`${t.minQuantity} >= 0 and ${t.maxQuantity} >= ${t.minQuantity}`),
+		index('price_items_service_idx').on(t.serviceId)
+	]
+);
+
+export const BOOKING_STATUSES = ['requested', 'scheduled', 'done', 'cancelled'] as const;
+export type BookingStatus = (typeof BOOKING_STATUSES)[number];
+
+export type BookingLine = {
+	priceItemId: string | null;
+	label: string;
+	unit: PriceUnit;
+	quantity: number;
+	unitPriceCents: number;
+	totalCents: number;
+};
+
+/**
+ * Booking requests from the price calculator, and jobs TNL adds itself. Operational data: not
+ * published, not counted by the banner. TNL confirms the date (planner) and the final price.
+ */
+export const bookings = pgTable(
+	'bookings',
+	{
+		id: uuid('id').primaryKey().defaultRandom(),
+		/** Shown as TNL-<number>. */
+		number: integer('number').notNull().generatedAlwaysAsIdentity({ startWith: 1001 }),
+		status: text('status', { enum: BOOKING_STATUSES }).notNull().default('requested'),
+		source: text('source', { enum: ['website', 'cms'] }).notNull().default('website'),
+		firstName: text('first_name').notNull(),
+		lastName: text('last_name'),
+		email: text('email'),
+		phone: text('phone'),
+		street: text('street'),
+		postcode: text('postcode'),
+		city: text('city'),
+		serviceId: uuid('service_id').references(() => services.id, { onDelete: 'set null' }),
+		/** The service title when booked, so a renamed or deleted service keeps the booking readable. */
+		serviceTitle: text('service_title'),
+		lines: jsonb('lines').$type<BookingLine[]>().notNull().default([]),
+		/** Estimate in euro cents excluding VAT, recalculated on the server from published prices. */
+		estimateCents: integer('estimate_cents').notNull().default(0),
+		vatRate: smallint('vat_rate').notNull().default(21),
+		preferredPeriod: text('preferred_period'),
+		message: text('message'),
+		scheduledStart: date('scheduled_start'),
+		scheduledEnd: date('scheduled_end'),
+		finalPriceCents: integer('final_price_cents'),
+		internalNotes: text('internal_notes').notNull().default(''),
+		isRead: boolean('is_read').notNull().default(false),
+		notifiedAt: timestamp('notified_at', { withTimezone: true }),
+		...timestamps
+	},
+	(t) => [
+		check('bookings_status', sql`${t.status} in ('requested', 'scheduled', 'done', 'cancelled')`),
+		check('bookings_source', sql`${t.source} in ('website', 'cms')`),
+		check('bookings_dates', sql`${t.scheduledEnd} is null or ${t.scheduledEnd} >= ${t.scheduledStart}`),
+		check('bookings_scheduled_has_date', sql`${t.status} <> 'scheduled' or ${t.scheduledStart} is not null`),
+		uniqueIndex('bookings_number_idx').on(t.number),
+		index('bookings_status_idx').on(t.status),
+		index('bookings_scheduled_idx').on(t.scheduledStart),
+		index('bookings_created_idx').on(t.createdAt)
+	]
 );
 
 export const builds = pgTable(
@@ -316,5 +427,6 @@ export const contentTables = {
 	posts,
 	media,
 	settings,
-	redirects
+	redirects,
+	priceItems
 } as const;

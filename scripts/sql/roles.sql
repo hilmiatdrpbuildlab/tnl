@@ -17,7 +17,7 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT USAGE, SELECT ON SEQUENCES TO tn
 -- tnl_build: read-only on the tables the public site is built from (plus builds for mark-live).
 GRANT USAGE ON SCHEMA public TO tnl_build;
 GRANT SELECT ON pages, services, projects, project_media, reviews, faqs, stats, posts,
-  media, settings, redirects TO tnl_build;
+  media, settings, redirects, price_items TO tnl_build;
 -- mark-live runs in the Workers Builds deploy step and only flips the build row.
 GRANT SELECT, UPDATE (status, finished_at, detail, build_uuid) ON builds TO tnl_build;
 

@@ -9,6 +9,7 @@ export function GET() {
 	const paths = [
 		...(noindex.has('home') ? [] : ['/']),
 		...(['diensten', 'projecten', 'over-ons', 'contact'] as const).filter((s) => !noindex.has(s)).map((s) => `/${s}`),
+		...(c.priceItems.length && !noindex.has('prijs-berekenen') ? ['/prijs-berekenen'] : []),
 		...(c.posts.length && !noindex.has('blog') ? ['/blog'] : []),
 		...c.services.map((s) => `/diensten/${s.slug}`),
 		...c.projects.map((p) => `/projecten/${p.slug}`),

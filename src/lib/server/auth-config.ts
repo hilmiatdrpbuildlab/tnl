@@ -25,7 +25,7 @@ export interface AuthDeps {
 	allowSignUp?: boolean;
 	/** The SvelteKit cookie plugin, when running inside the app. */
 	extraPlugins?: BetterAuthPlugin[];
-	/** Sign in with the password alone. Local development only (AUTH_SKIP_OTP, see auth.ts). */
+	/** Sign in with the password alone (AUTH_SKIP_OTP=1, see auth.ts). */
 	skipOtp?: boolean;
 }
 

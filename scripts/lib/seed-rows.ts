@@ -69,7 +69,13 @@ export async function buildSeedRows(): Promise<{ rows: Rows; photos: ProcessedPh
 		posts: [],
 		media,
 		settings: [{ id: true, ...d.seedSettings, pendingDeletions: [], ...ts }],
-		redirects: d.seedRedirects.map((r) => ({ ...r, ...ts }))
+		redirects: d.seedRedirects.map((r) => ({ ...r, ...ts })),
+		priceItems: d.seedPriceItems.map((p) => ({
+			...p,
+			serviceId: d.seedServices.find((s) => s.slug === p.serviceId)!.id,
+			isPublished: true,
+			...ts
+		}))
 	};
 	return { rows, photos, files };
 }

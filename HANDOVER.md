@@ -35,9 +35,10 @@ ADMIN_EMAIL=grouptnl@outlook.com npm run seed:account -- --reset
 ```
 
 It prints a new password, signs out every session and clears a code lockout. Send it to the
-client separately from the gate credentials (`npm run send-invite -- login --password '…'`).
-If the client lost the gate password: Cloudflare → `tnl-website` → Settings → Variables and
-Secrets → `ADMIN_GATE_PASSWORD`, then `npm run send-invite -- gate`.
+client separately from the unlock link (`npm run send-invite -- login --password '…'`).
+If the unlock link leaked or the client lost it: Cloudflare → `tnl` → Settings → Variables and
+Secrets → set a new `ADMIN_UNLOCK_KEY` (every browser is locked out again), then
+`npm run send-invite -- gate`.
 
 A lockout after 10 wrong codes lifts by itself after 15 minutes.
 

@@ -6,4 +6,4 @@
 	let { ctx }: { ctx: ViewCtx } = $props();
 </script>
 
-<Header path={ctx.path} phone={ctx.layout.settings.company.phone} showBlog={ctx.layout.hasPosts} onDark />
+<Header path={ctx.path} phone={ctx.layout.settings.company.phone} showBlog={ctx.layout.hasPosts} showPrices={ctx.layout.hasPrices} onDark />

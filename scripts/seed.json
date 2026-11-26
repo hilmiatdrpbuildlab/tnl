@@ -114,6 +114,20 @@
 				"noindex": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "5a9e0000-0000-4000-8000-000000000007",
+				"slug": "prijs-berekenen",
+				"title": "Prijs berekenen",
+				"intro": "Bereken zelf een richtprijs voor tuinaanleg, tuinonderhoud of een klus, en vraag meteen een afspraak aan.",
+				"body": "",
+				"heroMediaId": null,
+				"blocks": {},
+				"seoTitle": "Prijs berekenen voor tuinwerk | TNL Group",
+				"metaDescription": "Wat kost tuinaanleg, haag snoeien of een terras reinigen? Bereken een richtprijs per m², meter of uur en vraag een afspraak aan bij TNL Group.",
+				"noindex": false,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
 			}
 		],
 		"services": [
@@ -142,7 +156,7 @@
 					}
 				],
 				"tileTheme": "forest",
-				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000002",
+				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000008",
 				"sortOrder": 1,
 				"seoTitle": "Tuinaanleg en verharding | TNL Group",
 				"metaDescription": "Tuinaanleg van A tot Z: gazon, volledige tuinprojecten, terrassen, opritten, tuinpaden, schuttingen en grondwerken door TNL Group.",
@@ -167,7 +181,7 @@
 					}
 				],
 				"tileTheme": "olive",
-				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000003",
+				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000010",
 				"sortOrder": 2,
 				"seoTitle": "Tuinonderhoud | TNL Group",
 				"metaDescription": "Snoeien, maaien en verticuteren voor particuliere tuinen, bedrijfsterreinen, parkings en openbaar groen. Tuinonderhoud door TNL Group.",
@@ -200,7 +214,7 @@
 					}
 				],
 				"tileTheme": "light",
-				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000007",
+				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000009",
 				"sortOrder": 3,
 				"seoTitle": "Klusjesdienst | TNL Group",
 				"metaDescription": "Kleine karweien, stort en puin afvoeren, bomen vellen, stronken verwijderen en verharding en dakgoten reinigen: de klusjesdienst van TNL Group.",
@@ -286,6 +300,258 @@
 				"afterMediaId": null,
 				"isFeatured": false,
 				"sortOrder": 4,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000005",
+				"slug": "oprit-in-steenslag-herenhuis",
+				"title": "Oprit in steenslag bij een herenhuis",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"subService": "Verharding",
+				"summary": "Een oude oprit in verzakte betontegels maakt plaats voor een brede oprit in steenslag.",
+				"body": "De oude oprit in betontegels was verzakt en overwoekerd. Wij braken ze uit en legden een brede oprit in steenslag aan, van de poort tot aan het herenhuis.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000012",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000011",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000012",
+				"isFeatured": false,
+				"sortOrder": 5,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000006",
+				"slug": "verwilderde-achtertuin-wordt-gazon",
+				"title": "Verwilderde achtertuin wordt gazon",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"subService": "Tuinaanleg",
+				"summary": "Een verwilderde achtertuin, leeggemaakt en aangelegd als strak gazon.",
+				"body": "Onkruid, oud hout en wilde opslag gingen eruit. De grond werd geëgaliseerd en er kwam een nieuw gazon langs de betonschutting.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000014",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000013",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000014",
+				"isFeatured": false,
+				"sortOrder": 6,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000007",
+				"slug": "terras-met-plantenbakken-en-pergola",
+				"title": "Terras met plantenbakken en pergola",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"subService": "Verharding",
+				"summary": "Van kale grond naar een terras in klinkers met verhoogde plantenbakken en een pergola.",
+				"body": "Een kale tuin werd een terras in klinkers, met verhoogde plantenbakken om te kweken en een pergola met zonnezeil.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000016",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000015",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000016",
+				"isFeatured": false,
+				"sortOrder": 7,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000008",
+				"slug": "border-langs-het-gazon",
+				"title": "Border langs het gazon",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"subService": "Tuinaanleg",
+				"summary": "Een smalle strook langs de gevel wordt een beplante border naast het gazon.",
+				"body": "Langs de gevel legden wij een border aan met boordsteen en nieuwe beplanting, netjes afgewerkt tegen het gazon.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000018",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000017",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000018",
+				"isFeatured": false,
+				"sortOrder": 8,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000009",
+				"slug": "terras-gereinigd",
+				"title": "Terras gereinigd",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"subService": "Reinigen",
+				"summary": "Een terras vol mos en groene aanslag, weer proper.",
+				"body": "Mos en groene aanslag hadden het terras glad en grauw gemaakt. Na een grondige reiniging zijn de tegels weer als nieuw.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000020",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000019",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000020",
+				"isFeatured": false,
+				"sortOrder": 9,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000010",
+				"slug": "tennisterrein-in-gravel-opgeknapt",
+				"title": "Tennisterrein in gravel opgeknapt",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"subService": "Kleine karweien",
+				"summary": "Een tennisterrein in gravel, vlak gelegd en opnieuw belijnd.",
+				"body": "Het gravel werd aangevuld en vlak gelegd en de lijnen opnieuw aangebracht, zodat het terrein klaar is voor het nieuwe seizoen.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000022",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000021",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000022",
+				"isFeatured": false,
+				"sortOrder": 10,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000011",
+				"slug": "toilet-met-nieuwe-vloertegels",
+				"title": "Toilet met nieuwe vloertegels",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"subService": "Kleine karweien",
+				"summary": "Een verouderd toilet krijgt een nieuwe vloer in motieftegels.",
+				"body": "De oude vloertegels gingen eruit. In de plaats kwam een vloer in motieftegels die het toilet een frisse look geeft.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000024",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000023",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000024",
+				"isFeatured": false,
+				"sortOrder": 11,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000012",
+				"slug": "houten-tuinhuis-geplaatst",
+				"title": "Houten tuinhuis geplaatst",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"subService": "Kleine karweien",
+				"summary": "Van bouwpakket tot afgewerkt houten tuinhuis.",
+				"body": "Wij bouwden het tuinhuis op vanuit het bouwpakket, van fundering tot dak, klaar om te gebruiken.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000026",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000025",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000026",
+				"isFeatured": false,
+				"sortOrder": 12,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000014",
+				"slug": "haag-langs-de-stoep-gesnoeid",
+				"title": "Haag langs de stoep gesnoeid",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"subService": "Tuinen",
+				"summary": "Een uitgegroeide haag langs het voetpad, strak teruggesnoeid.",
+				"body": "De haag groeide over het voetpad. Na het snoeien is ze weer smal en strak, en kan iedereen er vlot langs.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000029",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000028",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000029",
+				"isFeatured": false,
+				"sortOrder": 14,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000015",
+				"slug": "hagen-in-vorm-gesnoeid",
+				"title": "Hagen in vorm gesnoeid",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"subService": "Tuinen",
+				"summary": "Golvende hagen en haagblokken bijgesnoeid, met strakke gazonranden.",
+				"body": "De golvende haag en de hoge haagblokken kregen opnieuw hun vorm, en de gazonranden werden strak afgestoken.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000031",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000030",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000031",
+				"isFeatured": false,
+				"sortOrder": 15,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000016",
+				"slug": "hoge-coniferenhaag-gesnoeid",
+				"title": "Hoge coniferenhaag gesnoeid",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"subService": "Tuinen",
+				"summary": "Een hoge coniferenhaag strak gesnoeid, zonder rommel achter te laten.",
+				"body": "Een hoge coniferenhaag werd strak gesnoeid. Een zeil op de grond vangt het snoeisel op, zodat de tuin proper blijft.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000033",
+				"beforeMediaId": "0e5a4c0e-0000-4000-8000-000000000032",
+				"afterMediaId": "0e5a4c0e-0000-4000-8000-000000000033",
+				"isFeatured": false,
+				"sortOrder": 16,
+				"location": null,
+				"completedOn": null,
+				"isPublished": true,
+				"seoTitle": null,
+				"metaDescription": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9a0f0000-0000-4000-8000-000000000013",
+				"slug": "dode-boom-geveld",
+				"title": "Dode boom geveld",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"subService": "Bomen vellen & stronken verwijderen",
+				"summary": "Een dode boom, stuk voor stuk afgezaagd vanuit de kruin.",
+				"body": "Een dode boom stond te dicht bij de tuin om in één keer om te zagen. Met klimuitrusting werd hij vanuit de kruin stuk voor stuk afgezaagd.",
+				"coverMediaId": "0e5a4c0e-0000-4000-8000-000000000027",
+				"beforeMediaId": null,
+				"afterMediaId": null,
+				"isFeatured": false,
+				"sortOrder": 13,
 				"location": null,
 				"completedOn": null,
 				"isPublished": true,
@@ -609,6 +875,824 @@
 				"unusedSince": null,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000008",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000008.jpg",
+				"fileName": "aanleg-voortuin-pad.jpg",
+				"mime": "image/jpeg",
+				"bytes": 523038,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voortuin met een pad in klinkers en betontegels tussen buxushagen en grind",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000008-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000008-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000008-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000008-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000009",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000009.jpg",
+				"fileName": "klus-keuken-herstelling.jpg",
+				"mime": "image/jpeg",
+				"bytes": 204224,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Medewerker van TNL herstelt de afvoer onder een keukenspoelbak",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000009-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000009-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000009-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000009-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000010",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000010.jpg",
+				"fileName": "onderhoud-boom-snoeien.jpg",
+				"mime": "image/jpeg",
+				"bytes": 732759,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Medewerker van TNL snoeit een boom vanaf een hoge ladder",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000010-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000010-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000010-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000010-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000011",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000011.jpg",
+				"fileName": "aanleg-oprit-herenhuis-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 547559,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: verzakte betontegels en onkruid op de oprit van een herenhuis",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000011-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000011-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000011-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000011-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000012",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000012.jpg",
+				"fileName": "aanleg-oprit-herenhuis-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 577617,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: brede oprit in steenslag tot aan het herenhuis",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000012-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000012-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000012-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000012-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000013",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000013.jpg",
+				"fileName": "aanleg-gazon-achtertuin-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 658630,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: verwilderde achtertuin met onkruid en oud hout",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000013-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000013-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000013-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000013-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000014",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000014.jpg",
+				"fileName": "aanleg-gazon-achtertuin-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 644733,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: strak gazon langs de betonschutting",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000014-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000014-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000014-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000014-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000015",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000015.jpg",
+				"fileName": "aanleg-terras-pergola-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 548765,
+				"width": 1920,
+				"height": 1440,
+				"alt": "Voor: kale tuin met losse grond en struiken",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000015-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000015-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000015-960.webp"
+					},
+					{
+						"w": 1600,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000015-1600.webp"
+					},
+					{
+						"w": 1920,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000015-1920.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000016",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000016.jpg",
+				"fileName": "aanleg-terras-pergola-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 341051,
+				"width": 1920,
+				"height": 1401,
+				"alt": "Na: terras in klinkers met verhoogde plantenbakken en een pergola",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000016-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000016-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000016-960.webp"
+					},
+					{
+						"w": 1600,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000016-1600.webp"
+					},
+					{
+						"w": 1920,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000016-1920.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000017",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000017.jpg",
+				"fileName": "aanleg-border-gazon-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 445232,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: smalle strook langs de gevel met een houten schutting",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000017-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000017-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000017-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000017-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000018",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000018.jpg",
+				"fileName": "aanleg-border-gazon-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 570104,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: beplante border met boordsteen naast het gazon",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000018-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000018-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000018-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000018-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000019",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000019.jpg",
+				"fileName": "klus-terras-reinigen-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 460966,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: terras vol mos en groene aanslag",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000019-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000019-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000019-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000019-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000020",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000020.jpg",
+				"fileName": "klus-terras-reinigen-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 410479,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: gereinigd terras met propere tegels",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000020-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000020-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000020-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000020-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000021",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000021.jpg",
+				"fileName": "klus-tennisterrein-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 616934,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: tennisterrein in gravel met vervaagde lijnen",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000021-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000021-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000021-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000021-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000022",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000022.jpg",
+				"fileName": "klus-tennisterrein-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 520643,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: vlak gelegd tennisterrein met nieuwe lijnen",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000022-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000022-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000022-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000022-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000023",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000023.jpg",
+				"fileName": "klus-toilet-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 243515,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: toilet met oude vloertegels",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000023-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000023-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000023-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000023-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000024",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000024.jpg",
+				"fileName": "klus-toilet-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 401544,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: toilet met een nieuwe vloer in motieftegels",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000024-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000024-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000024-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000024-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000025",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000025.jpg",
+				"fileName": "klus-tuinhuis-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 411813,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: bouwpakket van een houten tuinhuis op het gazon",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000025-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000025-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000025-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000025-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000026",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000026.jpg",
+				"fileName": "klus-tuinhuis-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 344471,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: afgewerkt houten tuinhuis in de tuin",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000026-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000026-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000026-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000026-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000027",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000027.jpg",
+				"fileName": "klus-boom-vellen.jpg",
+				"mime": "image/jpeg",
+				"bytes": 578656,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Boomverzorger met klimuitrusting hoog in een dode boom",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000027-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000027-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000027-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000027-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000028",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000028.jpg",
+				"fileName": "onderhoud-haag-stoep-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 382726,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: uitgegroeide haag over het voetpad",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000028-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000028-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000028-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000028-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000029",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000029.jpg",
+				"fileName": "onderhoud-haag-stoep-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 506576,
+				"width": 1920,
+				"height": 1440,
+				"alt": "Na: strak gesnoeide haag langs het voetpad",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000029-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000029-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000029-960.webp"
+					},
+					{
+						"w": 1600,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000029-1600.webp"
+					},
+					{
+						"w": 1920,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000029-1920.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000030",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000030.jpg",
+				"fileName": "onderhoud-hagen-vorm-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 651098,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: golvende haag en haagblokken die uit vorm groeien",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000030-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000030-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000030-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000030-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000031",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000031.jpg",
+				"fileName": "onderhoud-hagen-vorm-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 601351,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: hagen in vorm gesnoeid met strakke gazonranden",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000031-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000031-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000031-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000031-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000032",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000032.jpg",
+				"fileName": "onderhoud-coniferenhaag-voor.jpg",
+				"mime": "image/jpeg",
+				"bytes": 460571,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Voor: hoge coniferenhaag, uitgegroeid, met een zeil op de grond",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000032-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000032-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000032-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000032-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "0e5a4c0e-0000-4000-8000-000000000033",
+				"objectKey": "originals/0e5a4c0e-0000-4000-8000-000000000033.jpg",
+				"fileName": "onderhoud-coniferenhaag-na.jpg",
+				"mime": "image/jpeg",
+				"bytes": 280666,
+				"width": 1440,
+				"height": 1920,
+				"alt": "Na: hoge coniferenhaag strak gesnoeid",
+				"variants": [
+					{
+						"w": 480,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000033-480.webp"
+					},
+					{
+						"w": 720,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000033-720.webp"
+					},
+					{
+						"w": 960,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000033-960.webp"
+					},
+					{
+						"w": 1440,
+						"src": "/media/0e5a4c0e-0000-4000-8000-000000000033-1440.webp"
+					}
+				],
+				"unusedSince": null,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
 			}
 		],
 		"settings": [
@@ -624,10 +1708,18 @@
 					"phone": "+32 (0) 495 75 54 37"
 				},
 				"socials": {
-					"facebook": "https://www.facebook.com/share/19JzXtyX3a/",
+					"facebook": "https://www.facebook.com/share/1CctZ3XtTg/",
 					"instagram": "https://www.instagram.com/grouptnl"
 				},
 				"notifyEmail": "grouptnl@outlook.com",
+				"calculator": {
+					"vatRate": 21,
+					"minimumCents": 7500,
+					"travelCents": 0,
+					"marginPercent": 15,
+					"intro": "Kies wat u wilt laten doen en vul de hoeveelheid in. U ziet meteen een richtprijs. Stuur daarna uw aanvraag: wij bekijken uw tuin en bevestigen de datum en de definitieve prijs.",
+					"disclaimer": "Dit is een vrijblijvende richtprijs inclusief 21% btw. De definitieve prijs hangt af van de toestand ter plaatse, de bereikbaarheid en de gekozen materialen, en bevestigen wij na een plaatsbezoek of op basis van foto’s."
+				},
 				"pendingDeletions": [],
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
@@ -652,6 +1744,246 @@
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			}
+		],
+		"priceItems": [
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000001",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Gazon inzaaien",
+				"description": "Grond voorbereiden, egaliseren en inzaaien.",
+				"unit": "m2",
+				"unitPriceCents": 800,
+				"minQuantity": 10,
+				"maxQuantity": 5000,
+				"sortOrder": 1,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000002",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Graszoden leggen",
+				"description": "Grond voorbereiden en graszoden leggen, meteen een groen gazon.",
+				"unit": "m2",
+				"unitPriceCents": 1600,
+				"minQuantity": 10,
+				"maxQuantity": 3000,
+				"sortOrder": 2,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000003",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Terras of pad in klinkers of tegels",
+				"description": "Inclusief uitgraven en fundering, materiaal naar keuze apart te bespreken.",
+				"unit": "m2",
+				"unitPriceCents": 9500,
+				"minQuantity": 5,
+				"maxQuantity": 1000,
+				"sortOrder": 3,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000004",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Oprit in steenslag",
+				"description": "Uitgraven, worteldoek en steenslag.",
+				"unit": "m2",
+				"unitPriceCents": 3500,
+				"minQuantity": 10,
+				"maxQuantity": 1000,
+				"sortOrder": 4,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000005",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Schutting plaatsen",
+				"description": "Houten schutting of draadafsluiting, palen inbegrepen.",
+				"unit": "m",
+				"unitPriceCents": 11000,
+				"minQuantity": 2,
+				"maxQuantity": 300,
+				"sortOrder": 5,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000006",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000001",
+				"label": "Grondwerken met minigraver",
+				"description": "Afgraven, nivelleren of afbraakwerk, met machinist.",
+				"unit": "uur",
+				"unitPriceCents": 7500,
+				"minQuantity": 2,
+				"maxQuantity": 80,
+				"sortOrder": 6,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000007",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"label": "Gazon maaien",
+				"description": "Maaien en randen afwerken, maaisel afgevoerd.",
+				"unit": "m2",
+				"unitPriceCents": 20,
+				"minQuantity": 50,
+				"maxQuantity": 20000,
+				"sortOrder": 7,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000008",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"label": "Haag snoeien tot 2 m",
+				"description": "Zijkanten en bovenkant, snoeisel afgevoerd.",
+				"unit": "m",
+				"unitPriceCents": 600,
+				"minQuantity": 5,
+				"maxQuantity": 1000,
+				"sortOrder": 8,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000009",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"label": "Hoge haag snoeien boven 2 m",
+				"description": "Met ladder of hoogwerker, snoeisel afgevoerd.",
+				"unit": "m",
+				"unitPriceCents": 1100,
+				"minQuantity": 5,
+				"maxQuantity": 1000,
+				"sortOrder": 9,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000010",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"label": "Gazon verticuteren",
+				"description": "Mos en vilt verwijderen, eventueel bijzaaien.",
+				"unit": "m2",
+				"unitPriceCents": 60,
+				"minQuantity": 50,
+				"maxQuantity": 10000,
+				"sortOrder": 10,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000011",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000002",
+				"label": "Tuinonderhoud per uur",
+				"description": "Wieden, snoeien, opruimen: wat uw tuin nodig heeft.",
+				"unit": "uur",
+				"unitPriceCents": 4500,
+				"minQuantity": 2,
+				"maxQuantity": 200,
+				"sortOrder": 11,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000012",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Boom vellen tot 10 m",
+				"description": "Vellen en afvoeren, stronk niet inbegrepen.",
+				"unit": "stuk",
+				"unitPriceCents": 35000,
+				"minQuantity": 1,
+				"maxQuantity": 20,
+				"sortOrder": 12,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000013",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Boomstronk frezen",
+				"description": "Stronk tot onder het maaiveld uitfrezen.",
+				"unit": "stuk",
+				"unitPriceCents": 9000,
+				"minQuantity": 1,
+				"maxQuantity": 30,
+				"sortOrder": 13,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000014",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Terras of oprit reinigen",
+				"description": "Hogedrukreiniging, mos en aanslag verwijderd.",
+				"unit": "m2",
+				"unitPriceCents": 400,
+				"minQuantity": 10,
+				"maxQuantity": 2000,
+				"sortOrder": 14,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000015",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Dakgoten reinigen",
+				"description": "Leegmaken en doorspoelen.",
+				"unit": "m",
+				"unitPriceCents": 500,
+				"minQuantity": 5,
+				"maxQuantity": 300,
+				"sortOrder": 15,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000016",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Groenafval of puin afvoeren",
+				"description": "Per volle aanhangwagen, stortkosten inbegrepen.",
+				"unit": "stuk",
+				"unitPriceCents": 9500,
+				"minQuantity": 1,
+				"maxQuantity": 20,
+				"sortOrder": 16,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			},
+			{
+				"id": "9e1c0000-0000-4000-8000-000000000017",
+				"serviceId": "5e7c0000-0000-4000-8000-000000000003",
+				"label": "Kleine karweien per uur",
+				"description": "Herstellingen en klusjes in en rond het huis.",
+				"unit": "uur",
+				"unitPriceCents": 4500,
+				"minQuantity": 1,
+				"maxQuantity": 100,
+				"sortOrder": 17,
+				"isPublished": true,
+				"createdAt": "2026-09-30T00:00:00.000Z",
+				"updatedAt": "2026-09-30T00:00:00.000Z"
+			}
 		]
 	},
 	"files": {
@@ -661,6 +1993,32 @@
 		"0e5a4c0e-0000-4000-8000-000000000004": "onderhoud-gazon.jpg",
 		"0e5a4c0e-0000-4000-8000-000000000005": "project-voor.jpg",
 		"0e5a4c0e-0000-4000-8000-000000000006": "project-na.jpg",
-		"0e5a4c0e-0000-4000-8000-000000000007": "stock/klus-bomen-vellen.jpg"
+		"0e5a4c0e-0000-4000-8000-000000000007": "stock/klus-bomen-vellen.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000008": "tnl/aanleg-voortuin-pad.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000009": "tnl/klus-keuken-herstelling.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000010": "tnl/onderhoud-boom-snoeien.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000011": "tnl/aanleg-oprit-herenhuis-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000012": "tnl/aanleg-oprit-herenhuis-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000013": "tnl/aanleg-gazon-achtertuin-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000014": "tnl/aanleg-gazon-achtertuin-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000015": "tnl/aanleg-terras-pergola-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000016": "tnl/aanleg-terras-pergola-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000017": "tnl/aanleg-border-gazon-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000018": "tnl/aanleg-border-gazon-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000019": "tnl/klus-terras-reinigen-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000020": "tnl/klus-terras-reinigen-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000021": "tnl/klus-tennisterrein-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000022": "tnl/klus-tennisterrein-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000023": "tnl/klus-toilet-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000024": "tnl/klus-toilet-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000025": "tnl/klus-tuinhuis-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000026": "tnl/klus-tuinhuis-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000027": "tnl/klus-boom-vellen.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000028": "tnl/onderhoud-haag-stoep-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000029": "tnl/onderhoud-haag-stoep-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000030": "tnl/onderhoud-hagen-vorm-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000031": "tnl/onderhoud-hagen-vorm-na.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000032": "tnl/onderhoud-coniferenhaag-voor.jpg",
+		"0e5a4c0e-0000-4000-8000-000000000033": "tnl/onderhoud-coniferenhaag-na.jpg"
 	}
 }

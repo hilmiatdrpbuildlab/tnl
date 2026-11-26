@@ -6,6 +6,7 @@ import { parseBlocks } from '../blocks';
 import { renderMarkdown } from '../markdown';
 import type { Img, SiteContent } from '../types';
 import type * as S from './db/schema';
+import { DEFAULT_CALCULATOR } from './db/schema';
 import { defaultVariant, srcsetOf, variantsFor } from '../media-rules';
 
 export interface Rows {
@@ -20,6 +21,7 @@ export interface Rows {
 	media: (typeof S.media.$inferSelect)[];
 	settings: (typeof S.settings.$inferSelect)[];
 	redirects: (typeof S.redirects.$inferSelect)[];
+	priceItems: (typeof S.priceItems.$inferSelect)[];
 }
 
 export type ImageMode = 'build' | 'preview';
@@ -174,6 +176,21 @@ export function mapContent(rows: Rows, opts: MapOptions): SiteContent {
 			metaDescription: p.metaDescription
 		}));
 
+	// Price lines of a hidden service are hidden too; lines without a service stay (general work).
+	const priceItems = (rows.priceItems ?? [])
+		.filter((p) => visible(p) && (!p.serviceId || serviceById.has(p.serviceId)))
+		.sort(bySort)
+		.map((p) => ({
+			id: p.id,
+			serviceId: p.serviceId,
+			label: p.label,
+			description: p.description,
+			unit: p.unit,
+			unitPriceCents: p.unitPriceCents,
+			minQuantity: p.minQuantity,
+			maxQuantity: p.maxQuantity
+		}));
+
 	const s = rows.settings[0];
 	if (!s) throw new Error('The settings row is missing. Run npm run db:seed.');
 
@@ -181,8 +198,10 @@ export function mapContent(rows: Rows, opts: MapOptions): SiteContent {
 		settings: {
 			company: s.company,
 			socials: s.socials ?? {},
-			notifyEmail: s.notifyEmail
+			notifyEmail: s.notifyEmail,
+			calculator: { ...DEFAULT_CALCULATOR, ...(s.calculator ?? {}) }
 		},
+		priceItems,
 		pages,
 		services,
 		projects,

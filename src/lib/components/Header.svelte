@@ -12,12 +12,15 @@
 		onDark?: boolean;
 		/** The blog link shows only when at least one post is published. */
 		showBlog?: boolean;
+		/** The calculator link shows only when prices are published. */
+		showPrices?: boolean;
 	}
-	let { path, phone, onDark = false, showBlog = false }: Props = $props();
+	let { path, phone, onDark = false, showBlog = false, showPrices = false }: Props = $props();
 
 	const links = $derived([
 		{ href: '/diensten', label: 'Diensten' },
 		{ href: '/projecten', label: 'Projecten' },
+		...(showPrices ? [{ href: '/prijs-berekenen', label: 'Prijs berekenen' }] : []),
 		{ href: '/over-ons', label: 'Over ons' },
 		...(showBlog ? [{ href: '/blog', label: 'Blog' }] : []),
 		{ href: '/contact', label: 'Contact' }

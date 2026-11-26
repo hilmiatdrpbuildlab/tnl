@@ -1,6 +1,7 @@
 <script lang="ts">
 	import AboutView from '$lib/views/AboutView.svelte';
 	import BlogView from '$lib/views/BlogView.svelte';
+	import CalculatorView from '$lib/views/CalculatorView.svelte';
 	import ContactView from '$lib/views/ContactView.svelte';
 	import HomeView from '$lib/views/HomeView.svelte';
 	import PostView from '$lib/views/PostView.svelte';
@@ -26,6 +27,7 @@
 	{:else if data.view === 'project'}<ProjectView {ctx} slug={data.slug} />
 	{:else if data.view === 'about'}<AboutView {ctx} />
 	{:else if data.view === 'contact'}<ContactView {ctx} />
+	{:else if data.view === 'calculator'}<CalculatorView {ctx} />
 	{:else if data.view === 'blog'}<BlogView {ctx} />
 	{:else if data.view === 'post'}<PostView {ctx} slug={data.slug} />{/if}
 </Shell>

@@ -8,7 +8,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import Icon from '$lib/components/icons/Icon.svelte';
 	import { formatDate } from '$lib/format';
-	import { breadcrumbs, business } from '$lib/schema-org';
+	import { breadcrumbs, business, project } from '$lib/schema-org';
 	import { buildSeo } from '$lib/seo';
 	import type { ViewCtx } from './context';
 	import HeroHeader from './HeroHeader.svelte';
@@ -35,6 +35,7 @@
 	meta={seo}
 	jsonLd={[
 		business(c.settings, url),
+		project(p, url),
 		breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Projecten', path: '/projecten' }, { name: p.title, path: `/projecten/${p.slug}` }], url)
 	]}
 />

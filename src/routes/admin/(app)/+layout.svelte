@@ -13,10 +13,14 @@
 		{ href: '/admin/reviews', label: 'Reviews' },
 		{ href: '/admin/faq', label: 'FAQ' },
 		{ href: '/admin/cijfers', label: 'Cijfers' },
+		{ href: '/admin/prijzen', label: 'Prijzen' },
 		{ href: '/admin/blog', label: 'Blog' },
 		{ href: '/admin/media', label: 'Media' },
-		{ group: 'Beheer' },
+		{ group: 'Klanten' },
+		{ href: '/admin/boekingen', label: 'Boekingen', badge: 'newBookings' },
+		{ href: '/admin/planner', label: 'Planner' },
 		{ href: '/admin/berichten', label: 'Berichten', badge: 'unread' },
+		{ group: 'Beheer' },
 		{ href: '/admin/seo', label: 'SEO & redirects' },
 		{ href: '/admin/instellingen', label: 'Instellingen' },
 		{ href: '/admin/account', label: 'Account' }
@@ -35,7 +39,7 @@
 				{:else}
 					<a href={item.href} aria-current={isCurrent(item.href, 'exact' in item) ? 'page' : undefined}>
 						{item.label}
-						{#if 'badge' in item && data.unread > 0}<span class="adm-count" aria-label="{data.unread} ongelezen">{data.unread}</span>{/if}
+						{#if 'badge' in item && data[item.badge] > 0}<span class="adm-count" aria-label="{data[item.badge]} {item.badge === 'unread' ? 'ongelezen' : 'nieuw'}">{data[item.badge]}</span>{/if}
 					</a>
 				{/if}
 			{/each}

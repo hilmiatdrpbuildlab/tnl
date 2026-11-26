@@ -7,5 +7,5 @@
 </script>
 
 <div class="tnl-container">
-	<Header path={ctx.path} phone={ctx.layout.settings.company.phone} showBlog={ctx.layout.hasPosts} />
+	<Header path={ctx.path} phone={ctx.layout.settings.company.phone} showBlog={ctx.layout.hasPosts} showPrices={ctx.layout.hasPrices} />
 </div>

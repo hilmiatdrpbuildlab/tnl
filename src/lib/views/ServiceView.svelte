@@ -32,7 +32,7 @@
 	{meta}
 	jsonLd={[
 		business(c.settings, url),
-		service(s, url),
+		service(s, url, c.priceItems, c.settings.calculator),
 		faqPage(faqs),
 		breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Diensten', path: '/diensten' }, { name: s.title, path: `/diensten/${s.slug}` }], url)
 	]}
@@ -41,7 +41,11 @@
 <Hero variant="interior" image={s.hero} eyebrow="Diensten" title={s.title} panelText={s.summary}>
 	{#snippet header()}<HeroHeader {ctx} />{/snippet}
 	{#snippet actions()}
-		<a class="tnl-btn" href="/contact">Contacteer ons <span class="tnl-btn__dot"><Icon name="arrow-up-right" /></span></a>
+		{#if c.priceItems.some((p) => p.serviceId === s.id)}
+			<a class="tnl-btn" href="/prijs-berekenen#dienst-{s.slug}">Bereken uw prijs <span class="tnl-btn__dot"><Icon name="arrow-up-right" /></span></a>
+		{:else}
+			<a class="tnl-btn" href="/contact">Contacteer ons <span class="tnl-btn__dot"><Icon name="arrow-up-right" /></span></a>
+		{/if}
 	{/snippet}
 </Hero>
 

@@ -20,7 +20,7 @@ Locally, values live in `.dev.vars` (git-ignored, with an `.env.example` committ
 | `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` | Worker | secret | Neon credential with `storage:read` + `storage:write` |
 | `STORAGE_READ_KEY_ID`, `STORAGE_READ_SECRET` | build | build secret | A second credential with `storage:read` only |
 | `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL` | Worker | secret / variable | 32+ random bytes; the site URL |
-| `ADMIN_GATE_USER`, `ADMIN_GATE_PASSWORD` | Worker | secret | Empty in local development = gate off |
+| `ADMIN_UNLOCK_KEY` | Worker | secret | 32+ characters; `/admin/unlock?k=<key>`. Empty in local development = gate off; deployed without it, `/admin` stays closed |
 | `BREVO_API_KEY`, `MAIL_FROM`, `MAIL_FROM_NAME` | Worker | secret / variable | `MAIL_FROM` = `noreply@tnlgroup.be`, domain authenticated in Brevo |
 | `MAIL_REPLY_TO` | Worker | variable | `grouptnl@outlook.com` (login mail; form notifications reply to the customer) |
 | `DEPLOY_HOOK_URL` | Worker | secret | Anyone holding it can start builds |
@@ -32,4 +32,4 @@ Locally, values live in `.dev.vars` (git-ignored, with an `.env.example` committ
 | `NEON_STORAGE_READ_KEY_ID`, `NEON_STORAGE_READ_SECRET` | GitHub Actions | repository secrets | Read-only storage credential, for `media-mirror.yml` |
 | `ADMIN_EMAIL` | `seed-account` script only | local | Never deployed |
 
-The gate credentials and the CMS login go to the client separately, the gate first. One Man Agency's `send_invite` script is the model for doing this by e-mail.
+The unlock link and the CMS login go to the client separately, the gate first. One Man Agency's `send_invite` script is the model for doing this by e-mail.

@@ -1,12 +1,13 @@
 /**
  * Sends TNL their CMS access in two separate e-mails, gate first (docs/cms-plan/09-environments.md),
  * modelled on One Man Agency's send_invite. Run once per step:
- *   npm run send-invite -- gate    (ADMIN_GATE_USER / ADMIN_GATE_PASSWORD)
+ *   npm run send-invite -- gate    (the unlock link, from ADMIN_UNLOCK_KEY)
  *   npm run send-invite -- login --password '<from seed-account>'
  */
 import './lib/env';
 import { need } from './lib/env';
 import { sendMail } from '../src/lib/server/mail';
+import { GATE_MAX_AGE_DAYS } from '../src/lib/server/gate';
 
 const step = process.argv[2];
 const to = need('ADMIN_EMAIL');
@@ -20,12 +21,11 @@ if (step === 'gate') {
 		text: [
 			'Beste,',
 			'',
-			`Het beheer van uw website vindt u op ${site}/admin.`,
-			'Uw browser vraagt eerst om een gebruikersnaam en wachtwoord. Dat is een extra slot voor het CMS:',
+			'Het beheer van uw website zit achter een extra slot. Open deze link één keer op elke computer of telefoon waarmee u wilt werken:',
 			'',
-			`  Gebruikersnaam: ${need('ADMIN_GATE_USER')}`,
-			`  Wachtwoord:     ${need('ADMIN_GATE_PASSWORD')}`,
+			`  ${site}/admin/unlock?k=${need('ADMIN_UNLOCK_KEY')}`,
 			'',
+			`Daarna vindt u het beheer op ${site}/admin. Uw browser onthoudt de link ${GATE_MAX_AGE_DAYS} dagen.`,
 			'In een tweede e-mail krijgt u uw eigen login. Bewaar beide goed en deel ze met niemand.',
 			'',
 			'Met vriendelijke groeten,',
@@ -42,7 +42,7 @@ if (step === 'gate') {
 		text: [
 			'Beste,',
 			'',
-			`Na het extra slot logt u in op ${site}/admin met:`,
+			`Na het openen van de link uit de eerste e-mail logt u in op ${site}/admin met:`,
 			'',
 			`  E-mail:     ${to}`,
 			`  Wachtwoord: ${password}`,

@@ -11,7 +11,7 @@ day (publish, reset the password, restore a backup) is in [`HANDOVER.md`](HANDOV
 | Hosting | Cloudflare Workers with static assets, built by Workers Builds (`wrangler.jsonc`) |
 | Database | Neon Postgres through Drizzle ORM (`src/lib/server/db/schema.ts`, migrations in `drizzle/`) |
 | Media | Neon Object Storage (S3 API) behind `src/lib/server/storage.ts`; WebP variants at build |
-| Auth | Better Auth: e-mail + password + 6-digit code by e-mail, behind an HTTP Basic gate |
+| Auth | Better Auth: e-mail + password + 6-digit code by e-mail, behind an unlock-link gate |
 | Mail | Brevo (`src/lib/server/mail.ts`) |
 | Design | TNL Group design system v2, ported one to one (`src/lib/components`, `src/lib/styles`) |
 

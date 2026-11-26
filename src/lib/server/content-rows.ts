@@ -12,7 +12,7 @@ import type { Rows } from './content-map';
 export async function loadRows(db: Db, publishedOnly: boolean): Promise<Rows> {
 	const pub = (table: { isPublished: AnyPgColumn }) => (publishedOnly ? eq(table.isPublished, true) : undefined);
 
-	const [pages, services, projects, projectMedia, reviews, faqs, stats, posts, media, settings, redirects] =
+	const [pages, services, projects, projectMedia, reviews, faqs, stats, posts, media, settings, redirects, priceItems] =
 		await Promise.all([
 			db.select().from(t.pages),
 			db.select().from(t.services).where(pub(t.services)).orderBy(asc(t.services.sortOrder)),
@@ -24,7 +24,8 @@ export async function loadRows(db: Db, publishedOnly: boolean): Promise<Rows> {
 			db.select().from(t.posts).where(pub(t.posts)),
 			db.select().from(t.media),
 			db.select().from(t.settings),
-			db.select().from(t.redirects)
+			db.select().from(t.redirects),
+			db.select().from(t.priceItems).where(pub(t.priceItems)).orderBy(asc(t.priceItems.sortOrder))
 		]);
-	return { pages, services, projects, projectMedia, reviews, faqs, stats, posts, media, settings, redirects };
+	return { pages, services, projects, projectMedia, reviews, faqs, stats, posts, media, settings, redirects, priceItems };
 }

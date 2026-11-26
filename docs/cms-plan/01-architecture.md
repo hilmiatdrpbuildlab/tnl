@@ -10,7 +10,7 @@ flowchart LR
 
   subgraph cf["Cloudflare"]
     assets["<b>Static assets</b><br/>Prerendered pages, WebP images<br/>_redirects, _headers"]
-    routes["<b>Worker routes</b><br/>/admin/* behind Basic gate + login<br/>/api/submit for the contact form<br/>/api/publish, daily media sweep"]
+    routes["<b>Worker routes</b><br/>/admin/* behind unlock link + login<br/>/api/submit for the contact form<br/>/api/publish, daily media sweep"]
     builds["<b>Workers Builds</b><br/>build-images, prerender, verify<br/>reads Neon with a read-only role<br/>wrangler deploy, mark-live"]
   end
 

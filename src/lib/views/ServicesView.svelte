@@ -25,7 +25,7 @@
 	);
 </script>
 
-<Seo {meta} jsonLd={[business(c.settings, ctx.layout.siteUrl), ...c.services.map((s) => service(s, ctx.layout.siteUrl))]} />
+<Seo {meta} jsonLd={[business(c.settings, ctx.layout.siteUrl), ...c.services.map((s) => service(s, ctx.layout.siteUrl, c.priceItems, c.settings.calculator))]} />
 <SiteHeader {ctx} />
 
 <main id="main">

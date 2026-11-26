@@ -1,4 +1,6 @@
 /** Content types shared by the public components, the views, content.ts and the CMS preview. */
+import type { CalculatorSettings, PriceItem } from './pricing';
+export type { CalculatorSettings, PriceItem } from './pricing';
 
 export type TileTheme = 'forest' | 'olive' | 'light';
 export type ReviewSource = 'google' | 'facebook' | 'direct';
@@ -38,6 +40,7 @@ export interface SiteSettings {
 	company: Company;
 	socials: Socials;
 	notifyEmail: string;
+	calculator: CalculatorSettings;
 }
 
 export interface HomeBlocks {
@@ -170,6 +173,8 @@ export interface SiteContent {
 	stats: Stat[];
 	posts: Post[];
 	redirects: Redirect[];
+	/** Published price calculator lines, in calculator order. */
+	priceItems: PriceItem[];
 }
 
 /** Data every public layout needs (header, footer, JSON-LD). */
@@ -177,6 +182,7 @@ export interface LayoutData {
 	settings: SiteSettings;
 	services: Pick<Service, 'slug' | 'title'>[];
 	hasPosts: boolean;
+	hasPrices: boolean;
 	siteUrl: string;
 	noindexSite: boolean;
 	buildId: string;

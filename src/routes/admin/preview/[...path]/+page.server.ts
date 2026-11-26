@@ -24,6 +24,7 @@ export async function load({ params, locals }) {
 	else if (a === 'projecten' && content.projects.some((p) => p.slug === b)) view = 'project';
 	else if (a === 'over-ons' && !b) view = 'about';
 	else if (a === 'contact' && !b) view = 'contact';
+	else if (a === 'prijs-berekenen' && !b) view = 'calculator';
 	else if (a === 'blog' && !b) view = 'blog';
 	else if (a === 'blog' && content.posts.some((p) => p.slug === b)) view = 'post';
 	else error(404, 'Deze pagina bestaat (nog) niet');

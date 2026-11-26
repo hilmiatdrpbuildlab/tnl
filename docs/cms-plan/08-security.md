@@ -1,8 +1,8 @@
 # Security and privacy
 
-The public site has no attack surface beyond two POST routes. The CMS is protected in layers: the Basic gate, a password, a one-time code, and a server-side session check on every `/admin` load and action.
+The public site has no attack surface beyond two POST routes. The CMS is protected in layers: the unlock link, a password, a one-time code, and a server-side session check on every `/admin` load and action.
 
-- **Server-only secrets.** The database URLs, storage keys, the deploy hook, the Brevo key and the gate password are Worker secrets or build variables. None is imported into client code; use `$env/static/private` and `$env/dynamic/private` only.
+- **Server-only secrets.** The database URLs, storage keys, the deploy hook, the Brevo key and the unlock key are Worker secrets or build variables. None is imported into client code; use `$env/static/private` and `$env/dynamic/private` only.
 - **Three database roles.** `tnl_app` (read/write, used by the Worker), `tnl_build` (read-only on content tables, used by the prerender) and `tnl_backup` (read-only on every table, used only by the nightly dump). None is the Neon owner role.
 - **Every CMS mutation re-checks the session** in its form action or endpoint, not only in the layout. SvelteKit's built-in origin check stays on against CSRF.
 - **Uploads:** type sniffed from the file's bytes, not the file name; size capped; object keys are server-generated UUIDs; SVG uploads are not accepted.

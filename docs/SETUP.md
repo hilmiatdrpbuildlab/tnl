@@ -37,7 +37,7 @@ the agency's accounts. Each ends with the "done when" check from `cms-plan/10-ph
     `TURNSTILE_SITE_KEY`.
   - Worker variables and secrets (Settings → Variables and Secrets): `DATABASE_URL`,
     `STORAGE_ENDPOINT`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY`,
-    `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `ADMIN_GATE_USER`, `ADMIN_GATE_PASSWORD`,
+    `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `ADMIN_UNLOCK_KEY`,
     `BREVO_API_KEY`, `DEPLOY_HOOK_URL`, `BUILD_LOG_URL`, `TURNSTILE_SECRET`, `CRON_SECRET`
     (`STORAGE_BUCKET`, `MAIL_*` are in `wrangler.jsonc`).
   - Settings → Builds → Deploy hooks → create one for branch `main`; its URL is `DEPLOY_HOOK_URL`.

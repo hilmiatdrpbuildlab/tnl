@@ -15,7 +15,8 @@ const COUNTED = [
 	t.stats,
 	t.posts,
 	t.settings,
-	t.redirects
+	t.redirects,
+	t.priceItems
 ] as const;
 
 export async function lastLiveBuild(db: Db) {

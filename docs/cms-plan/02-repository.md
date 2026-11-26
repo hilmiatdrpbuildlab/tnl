@@ -5,7 +5,7 @@ One GitHub repository, `tnl-website`, mirrors the One Man Agency layout so the t
 ```
 src/
   app.d.ts                 Platform bindings and Locals (session, user)
-  hooks.server.ts          Basic gate for /admin, then session lookup
+  hooks.server.ts          Unlock gate for /admin, then session lookup
   lib/
     styles/                tokens.css, tnl.css copied from design-system-v2 (never edited here)
     components/            Public blocks: Header, Hero, ServiceTiles, ProjectCard, BeforeAfter, FAQ, ContactSection, Footer …
@@ -17,7 +17,7 @@ src/
       storage.ts           Neon Object Storage client (S3 SDK)
       media.ts             Upload, variants, reference check, delete
       auth.ts              Better Auth: e-mail + password + e-mail OTP second factor
-      gate.ts              HTTP Basic gate
+      gate.ts              Unlock-link gate
       mail.ts              Brevo transport
       publish.ts           Deploy hook call + build status
     seo.ts, schema-org.ts  Meta tags and JSON-LD

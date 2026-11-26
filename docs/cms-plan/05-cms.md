@@ -4,7 +4,7 @@ The CMS is reached by a direct link, `https://<site>/admin`, on the same domain 
 
 ## Getting in
 
-1. **HTTP Basic gate.** `hooks.server.ts` checks `ADMIN_GATE_USER` / `ADMIN_GATE_PASSWORD` before anything else. An anonymous request gets a plain-text 401 with no branding. This is the fix One Man Agency needed after Google Safe Browsing flagged its branded login form on a `*.vercel.app` URL as phishing; a `*.workers.dev` URL carries the same risk.
+1. **Unlock link.** `hooks.server.ts` checks the gate before anything else. Opening `/admin/unlock?k=<ADMIN_UNLOCK_KEY>` sets an HttpOnly cookie (an HMAC of the key, 180 days, path `/admin`); without it every `/admin` request gets a plain-text 404 with no branding. Rotating the key locks every browser out. This is the fix One Man Agency needed after Google Safe Browsing flagged its branded login form on a `*.vercel.app` URL as phishing; a `*.workers.dev` URL carries the same risk.
 2. **E-mail + password.** [Better Auth](https://www.better-auth.com/docs/plugins/2fa) with public sign-up disabled. The one account is created by `scripts/seed-account.ts`, which also resets a forgotten password.
 3. **One-time code by e-mail.** Better Auth's two-factor plugin with `sendOTP` sending a 6-digit code through Brevo. The code is valid for 5 minutes (the plugin's OTP options), with a *Code opnieuw sturen* link that appears after 60 seconds. A device is trusted for 30 days, so the client types a code about once a month per device. Keep the plugin's lockout after repeated wrong codes, which is on by default. Sessions are stored in Neon, in an `HttpOnly`, `Secure`, `SameSite=Lax` cookie scoped to `/admin`.
 

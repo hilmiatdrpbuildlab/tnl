@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "tnl-website",
+	"name": "tnl",
 	// Written by @sveltejs/adapter-cloudflare; scripts/add-scheduled.ts appends the cron handler.
 	"main": ".svelte-kit/cloudflare/_worker.js",
 	"compatibility_date": "2026-09-01",
@@ -8,7 +8,10 @@
 	"assets": {
 		"binding": "ASSETS",
 		"directory": ".svelte-kit/cloudflare",
-		"not_found_handling": "404-page"
+		"not_found_handling": "404-page",
+		// With not_found_handling set, unmatched paths get 404.html without reaching the Worker:
+		// the CMS and the API routes must go to the Worker first.
+		"run_worker_first": ["/admin", "/admin/*", "/api/*"]
 	},
 	"observability": { "enabled": true },
 	// Daily at 03:00 UTC: media sweep (files unused > 24 h) and 12-month submissions retention.
@@ -18,12 +21,20 @@
 	"ratelimits": [
 		{ "name": "SUBMIT_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
 	],
+	// Keep variables set in the dashboard (STORAGE_ENDPOINT, TURNSTILE_SITE_KEY, …) on every deploy.
+	"keep_vars": true,
 	"vars": {
 		"STORAGE_BUCKET": "media",
+		// Neon Object Storage of the `main` branch (project super-sunset-09782295, eu-central-1).
+		"STORAGE_ENDPOINT": "https://br-lingering-heart-b2j20p12.storage.c-6.eu-central-1.aws.neon.tech",
 		"MAIL_FROM": "noreply@tnlgroup.be",
 		"MAIL_FROM_NAME": "TNL Group",
-		"MAIL_REPLY_TO": "grouptnl@outlook.com"
-		// Set per environment in the dashboard: STORAGE_ENDPOINT, BETTER_AUTH_URL, PUBLIC_SITE_URL,
+		"MAIL_REPLY_TO": "grouptnl@outlook.com",
+		// No trailing slash: Better Auth compares it with the request's Origin header.
+		"BETTER_AUTH_URL": "https://tnl.goosebumpsevents.workers.dev",
+		// Password only, no e-mailed code (see src/lib/server/auth.ts). Remove to ask for the code again.
+		"AUTH_SKIP_OTP": "1"
+		// Set per environment in the dashboard: PUBLIC_SITE_URL,
 		// TURNSTILE_SITE_KEY, BUILD_LOG_URL. Secrets: see .env.example.
 	}
 }
