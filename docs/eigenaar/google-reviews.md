@@ -85,7 +85,7 @@ Er zijn twee technische wegen. *API* betekent: een beveiligde koppeling waarmee 
 
 **B1. Business Profile API (uw eigen profiel)**
 - U voegt DRP BuildLab toe als **beheerder** van uw profiel: business.google.com → menu → **Instellingen bedrijfsprofiel** → **Personen en toegang** → **Toevoegen** → ons e-mailadres → rol **Beheerder** → **Uitnodigen**. Een beheerder kan bijna alles, maar geen gebruikers toevoegen of het profiel verwijderen.
-- Wij maken een Google Cloud-project aan en vragen toegang aan bij Google.
+- U maakt een Google Cloud-project aan en vraagt toegang aan bij Google. Stap voor stap: zie [Google-reviews automatisch op uw website](google-business-profile-api.md).
 - Google stelt voorwaarden: het profiel moet **minstens 60 dagen geverifieerd en actief** zijn, en er moet een website bij horen.
 - Google noemt **geen termijn** voor goedkeuring. Reken op enkele weken; dat kunnen we niet versnellen.
 - Voordeel: alle reviews zijn beschikbaar, niet alleen een selectie.

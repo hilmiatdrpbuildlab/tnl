@@ -27,12 +27,13 @@ The proposals in this plan were approved on 30 September 2026 and are recorded b
 ## Still open (needs TNL)
 
 - [ ] **DNS access at GoDaddy**, or someone at TNL to add Brevo's DKIM and verification records for `tnlgroup.be`. Needed by phase 3. `tnlgroup.be` already has a DMARC policy of `quarantine`, so mail from an unsigned sender on it would be quarantined.
-- [ ] **Company number.** The team looks it up in the public KBO register (kbopub.economie.fgov.be), and TNL confirms it. Needed by phase 2.
+- [x] **Company number.** TNL sent VAT number BE1022621213 (26 November 2026); the site shows BE 1022.621.213 (check digits valid).
 - [x] **Facebook page URL.** TNL sent `https://www.facebook.com/share/1CctZ3XtTg/` (26 November 2026); set in the settings on `dev` and `main`.
 - [ ] **Phone field.** Ask TNL whether the contact form should get an optional *Telefoon* field (garden customers often prefer a callback). Needed by phase 3.
 - [ ] **Privacy notice.** The team drafts a short Dutch notice (what is collected, why, 12-month retention, contact); TNL approves it. Needed by phase 3.
 - [ ] **Retention.** TNL confirms that 12 months fits their own obligations. Needed by phase 6.
 - [ ] **Real content** through one checklist sent to TNL: reviews with the customers' permission (their Google Business Profile, if they have one), project details per photo set, figures they can back up, and whether they will write blog posts. Needed by phase 2.
-- [ ] **Prices (calculator).** The 17 starting prices in the CMS under *Prijzen* are the team's estimates for the Antwerp region (2026), excluding VAT, plus a €75 minimum per job and a ±15% range. TNL checks every line, the minimum and the VAT rate (21% by default; 6% only for renovation of homes older than 10 years) before the calculator goes live on tnlgroup.be.
+- [x] **Prices (calculator).** TNL does not want online estimates: every project is different (26 November 2026). All 17 price lines are unpublished, so the menu link, the service-page buttons and the price data disappear, and `/prijs-berekenen` redirects to `/contact`. Publishing a line under *Prijzen* brings the calculator back.
+- [x] **Google review link.** `https://g.page/r/CSbY8ojXALorEBM/review` (26 November 2026), set under *Instellingen*; shown in the footer and on the contact page. QR code and a printable A6 card in `docs/eigenaar/review-qr/`.
 - [ ] **Booking retention.** Booking requests (*Boekingen*) hold customer names, addresses and phone numbers and are **not** deleted automatically, unlike contact messages. TNL decides how long to keep finished and cancelled bookings (with their accountant, for invoices), and the privacy notice says so.
 - [ ] **Owner guides** in `docs/eigenaar/` (Dutch): Google reviews, online payments (Mollie), accounting link (Peppol). Each ends with "Wat wij van u nodig hebben". Payments and accounting are guides only; nothing is built until TNL has an account.

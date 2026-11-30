@@ -23,7 +23,7 @@ export const actions = {
 				email: str(f, 'email'),
 				phone: str(f, 'phone')
 			},
-			socials: { facebook: str(f, 'facebook'), instagram: str(f, 'instagram') },
+			socials: { facebook: str(f, 'facebook'), instagram: str(f, 'instagram'), googleReview: str(f, 'googleReview') },
 			notifyEmail: str(f, 'notifyEmail')
 		});
 		if (!parsed.success) return fail(400, { errors: fieldErrors(parsed.error.issues) });

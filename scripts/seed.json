@@ -60,7 +60,7 @@
 				"slug": "over-ons",
 				"title": "Over ons",
 				"intro": "Wat begon als een bedrijf gericht op particuliere tuinen, is uitgegroeid tot een betrouwbare partner voor het onderhoud van bedrijfsterreinen, parkings en openbaar groen.",
-				"body": "",
+				"body": "## Het verhaal achter TNL Group\n\nWat vandaag TNL Group is, begon ooit met een eenvoudig idee.\n\n### *2020* Een idee in coronatijd\n\nIn 2020, tijdens de coronaperiode, gingen enkele jonge kerels op zoek naar een alternatieve manier om in het weekend samen buiten aan de slag te gaan. Wat voor sommigen begon als een leuke bezigheid, groeide voor Tibo & Levi uit tot het begin van een groter verhaal.\n\n### *2021* TNL Tuinen\n\nIn 2021 werd TNL opgericht onder de naam TNL Tuinen. Naast hun toenmalige jobs bouwden Tibo & Levi stap voor stap aan hun eigen onderneming. Al van bij het begin hadden ze één duidelijke ambitie: hun passie omzetten in een professioneel bedrijf en hun ondernemerschap naar een hoger niveau tillen.\n\n### *2024* TNL Group\n\nIn 2024 besloten ze voluit voor hun ondernemersverhaal te gaan. Een belangrijke stap waarbij TNL Tuinen verder evolueerde naar TNL Group.\n\n### *Vandaag* Kwaliteit en service\n\nVandaag staat TNL Group voor twee jonge, gedreven ondernemers met een duidelijke visie en een groot respect voor hun klanten. Doorheen de jaren zijn kwaliteit en service uitgegroeid tot de fundamenten van onze werking. Twee waarden waar we elke dag opnieuw op inzetten en die ons motiveren om te blijven verbeteren, groeien en ontwikkelen.\n\n---\n\nWant stilstaan is achteruitgaan. Net zoals de natuur blijft groeien en evolueren, geloven ook wij in vooruitgang. Met de juiste aanpak, een sterke samenwerking en oog voor kwaliteit bouwen we elke dag verder aan de toekomst van TNL Group.\n\nUw vertrouwen is daarbij onze grootste groeikans. Samen maken we van uw project een nieuw hoofdstuk in ons verhaal.",
 				"heroMediaId": "0e5a4c0e-0000-4000-8000-000000000004",
 				"blocks": {
 					"statement": "Kwaliteit en service gaan hand in hand.",
@@ -1703,13 +1703,14 @@
 					"street": "Dorpstraat 64",
 					"postcode": "2040",
 					"city": "Berendrecht",
-					"companyNumber": "",
+					"companyNumber": "BE 1022.621.213",
 					"email": "grouptnl@outlook.com",
 					"phone": "+32 (0) 495 75 54 37"
 				},
 				"socials": {
 					"facebook": "https://www.facebook.com/share/1CctZ3XtTg/",
-					"instagram": "https://www.instagram.com/grouptnl"
+					"instagram": "https://www.instagram.com/grouptnl",
+					"googleReview": "https://g.page/r/CSbY8ojXALorEBM/review"
 				},
 				"notifyEmail": "grouptnl@outlook.com",
 				"calculator": {
@@ -1756,7 +1757,7 @@
 				"minQuantity": 10,
 				"maxQuantity": 5000,
 				"sortOrder": 1,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1770,7 +1771,7 @@
 				"minQuantity": 10,
 				"maxQuantity": 3000,
 				"sortOrder": 2,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1784,7 +1785,7 @@
 				"minQuantity": 5,
 				"maxQuantity": 1000,
 				"sortOrder": 3,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1798,7 +1799,7 @@
 				"minQuantity": 10,
 				"maxQuantity": 1000,
 				"sortOrder": 4,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1812,7 +1813,7 @@
 				"minQuantity": 2,
 				"maxQuantity": 300,
 				"sortOrder": 5,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1826,7 +1827,7 @@
 				"minQuantity": 2,
 				"maxQuantity": 80,
 				"sortOrder": 6,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1840,7 +1841,7 @@
 				"minQuantity": 50,
 				"maxQuantity": 20000,
 				"sortOrder": 7,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1854,7 +1855,7 @@
 				"minQuantity": 5,
 				"maxQuantity": 1000,
 				"sortOrder": 8,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1868,7 +1869,7 @@
 				"minQuantity": 5,
 				"maxQuantity": 1000,
 				"sortOrder": 9,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1882,7 +1883,7 @@
 				"minQuantity": 50,
 				"maxQuantity": 10000,
 				"sortOrder": 10,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1896,7 +1897,7 @@
 				"minQuantity": 2,
 				"maxQuantity": 200,
 				"sortOrder": 11,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1910,7 +1911,7 @@
 				"minQuantity": 1,
 				"maxQuantity": 20,
 				"sortOrder": 12,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1924,7 +1925,7 @@
 				"minQuantity": 1,
 				"maxQuantity": 30,
 				"sortOrder": 13,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1938,7 +1939,7 @@
 				"minQuantity": 10,
 				"maxQuantity": 2000,
 				"sortOrder": 14,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1952,7 +1953,7 @@
 				"minQuantity": 5,
 				"maxQuantity": 300,
 				"sortOrder": 15,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1966,7 +1967,7 @@
 				"minQuantity": 1,
 				"maxQuantity": 20,
 				"sortOrder": 16,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			},
@@ -1980,7 +1981,7 @@
 				"minQuantity": 1,
 				"maxQuantity": 100,
 				"sortOrder": 17,
-				"isPublished": true,
+				"isPublished": false,
 				"createdAt": "2026-09-30T00:00:00.000Z",
 				"updatedAt": "2026-09-30T00:00:00.000Z"
 			}

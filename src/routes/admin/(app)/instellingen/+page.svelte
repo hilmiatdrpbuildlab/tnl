@@ -29,7 +29,7 @@
 			<Field name="email" label="E-mail" type="email" value={c?.email} required error={e['company.email']} />
 			<Field name="phone" label="Telefoon" value={c?.phone} required error={e['company.phone']} hint="Schrijf het zoals het op de website moet staan: +32 (0) 495 75 54 37" />
 		</div>
-		<Field name="companyNumber" label="Ondernemingsnummer" value={c?.companyNumber} error={e['company.companyNumber']} hint="Wettelijk verplicht op een Belgische bedrijfswebsite. Bijvoorbeeld BE 0123.456.789." />
+		<Field name="companyNumber" label="Ondernemingsnummer" value={c?.companyNumber} error={e['company.companyNumber']} hint="Wettelijk verplicht op een Belgische bedrijfswebsite. Bijvoorbeeld BE 1022.621.213." />
 	</section>
 	<section class="adm-card">
 		<h2>Sociale media</h2>
@@ -37,6 +37,7 @@
 			<Field name="facebook" label="Facebook" type="url" value={so.facebook} error={e['socials.facebook']} />
 			<Field name="instagram" label="Instagram" type="url" value={so.instagram} error={e['socials.instagram']} />
 		</div>
+		<Field name="googleReview" label="Google-reviewlink" type="url" value={so.googleReview} error={e['socials.googleReview']} hint="De link naar het reviewformulier (g.page/r/…/review). Toont de knop 'Schrijf een review' in de footer en op de contactpagina." />
 	</section>
 	<section class="adm-card">
 		<h2>Contactformulier</h2>

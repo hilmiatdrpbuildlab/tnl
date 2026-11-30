@@ -61,6 +61,12 @@
 				<Icon name="phone" />
 				<div><strong>Telefoon</strong><a href={telHref(c.phone)}>{c.phone}</a></div>
 			</div>
+			{#if settings.socials.googleReview}
+				<div class="tnl-contact__row">
+					<Icon name="star" />
+					<div><strong>Tevreden klant?</strong><a href={settings.socials.googleReview} rel="noopener">Schrijf een review op Google</a></div>
+				</div>
+			{/if}
 		</div>
 	</div>
 	<div class="tnl-contact__card">

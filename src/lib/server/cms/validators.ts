@@ -120,13 +120,15 @@ export const settingsSchema = z.object({
 		companyNumber: z
 			.string()
 			.max(20)
-			.regex(/^$|^BE ?0?\d{3}\.?\d{3}\.?\d{3}$/, 'Schrijf het ondernemingsnummer als BE 0123.456.789.'),
+			// Belgian numbers start with 0 or, since 2023, with 1.
+			.regex(/^$|^BE ?[01]?\d{3}\.?\d{3}\.?\d{3}$/, 'Schrijf het ondernemingsnummer als BE 0123.456.789 of BE 1023.456.789.'),
 		email: z.string().pipe(z.email({ error: 'Vul een geldig e-mailadres in.' })),
 		phone
 	}),
 	socials: z.object({
 		facebook: z.union([z.literal(''), z.url({ error: 'Vul een volledige link in, beginnend met https://' })]),
-		instagram: z.union([z.literal(''), z.url({ error: 'Vul een volledige link in, beginnend met https://' })])
+		instagram: z.union([z.literal(''), z.url({ error: 'Vul een volledige link in, beginnend met https://' })]),
+		googleReview: z.union([z.literal(''), z.url({ error: 'Vul een volledige link in, beginnend met https://' })]).optional()
 	}),
 	notifyEmail: z.string().pipe(z.email({ error: 'Vul een geldig e-mailadres in.' }))
 });

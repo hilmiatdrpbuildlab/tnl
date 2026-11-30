@@ -34,6 +34,8 @@ export interface Company {
 export interface Socials {
 	facebook?: string;
 	instagram?: string;
+	/** Google's "write a review" link (g.page/r/…/review). */
+	googleReview?: string;
 }
 
 export interface SiteSettings {

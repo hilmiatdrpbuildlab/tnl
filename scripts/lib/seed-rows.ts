@@ -73,7 +73,8 @@ export async function buildSeedRows(): Promise<{ rows: Rows; photos: ProcessedPh
 		priceItems: d.seedPriceItems.map((p) => ({
 			...p,
 			serviceId: d.seedServices.find((s) => s.slug === p.serviceId)!.id,
-			isPublished: true,
+			// TNL does not want online estimates (30 November 2026); the lines stay for later.
+			isPublished: false,
 			...ts
 		}))
 	};

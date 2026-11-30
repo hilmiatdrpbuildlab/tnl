@@ -59,6 +59,11 @@
 							{/if}
 						</div>
 					{/if}
+					{#if settings.socials.googleReview}
+						<a class="tnl-footer__review" href={settings.socials.googleReview} rel="noopener"
+							><Icon name="star" /> Schrijf een review op Google</a
+						>
+					{/if}
 				</div>
 			</div>
 		</div>

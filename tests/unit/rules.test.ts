@@ -139,6 +139,9 @@ describe('CMS validation', () => {
 		};
 		expect(settingsSchema.safeParse(s).success).toBe(true);
 		expect(settingsSchema.safeParse({ ...s, company: { ...s.company, postcode: '20400' } }).success).toBe(false);
+		// Numbers issued since 2023 start with 1.
+		expect(settingsSchema.safeParse({ ...s, company: { ...s.company, companyNumber: 'BE 1022.621.213' } }).success).toBe(true);
+		expect(settingsSchema.safeParse({ ...s, company: { ...s.company, companyNumber: 'BE 2022.621.213' } }).success).toBe(false);
 	});
 	it('home blocks need a statement', () => {
 		expect(parseBlocks('home', { statement: '' }).success).toBe(false);

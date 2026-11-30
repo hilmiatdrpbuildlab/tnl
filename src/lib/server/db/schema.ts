@@ -263,7 +263,7 @@ export const settings = pgTable(
 		/** `id boolean primary key check (id)` forces a single row. */
 		id: boolean('id').primaryKey().default(true),
 		company: jsonb('company').$type<CompanyJson>().notNull(),
-		socials: jsonb('socials').$type<{ facebook?: string; instagram?: string }>().notNull().default({}),
+		socials: jsonb('socials').$type<{ facebook?: string; instagram?: string; googleReview?: string }>().notNull().default({}),
 		notifyEmail: text('notify_email').notNull(),
 		calculator: jsonb('calculator').$type<CalculatorJson>().notNull().default(DEFAULT_CALCULATOR),
 		/** Deletions since the last live publish, so the banner can count them (timestamps). */

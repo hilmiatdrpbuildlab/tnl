@@ -93,16 +93,16 @@ export const seedSettings = {
 		street: 'Dorpstraat 64',
 		postcode: '2040',
 		city: 'Berendrecht',
-		// Open item: look up in the KBO register and have TNL confirm. Empty = hidden in the footer,
-		// and verify-build prints a warning, because Belgian law requires it on the site.
-		companyNumber: '',
+		// From TNL's VAT number (26 November 2026). Belgian law requires it on the site.
+		companyNumber: 'BE 1022.621.213',
 		email: 'grouptnl@outlook.com',
 		phone: '+32 (0) 495 75 54 37'
 	},
 	socials: {
-		// Open item: TNL's page address. The share link is what the current site uses.
+		// Sent by TNL on 26 November 2026 (a share link, not the page address).
 		facebook: 'https://www.facebook.com/share/1CctZ3XtTg/',
-		instagram: 'https://www.instagram.com/grouptnl'
+		instagram: 'https://www.instagram.com/grouptnl',
+		googleReview: 'https://g.page/r/CSbY8ojXALorEBM/review'
 	},
 	notifyEmail: 'grouptnl@outlook.com',
 	calculator: {
@@ -239,8 +239,7 @@ export const seedPages = [
 			'Want stilstaan is achteruitgaan. Net zoals de natuur blijft groeien en evolueren, geloven ook wij in vooruitgang. Met de juiste aanpak, een sterke samenwerking en oog voor kwaliteit bouwen we elke dag verder aan de toekomst van TNL Group.',
 			'',
 			'Uw vertrouwen is daarbij onze grootste groeikans. Samen maken we van uw project een nieuw hoofdstuk in ons verhaal.'
-		].join('
-'),
+		].join('\n'),
 		heroMediaId: M['onderhoud-gazon'],
 		blocks: {
 			statement: 'Kwaliteit en service gaan hand in hand.',

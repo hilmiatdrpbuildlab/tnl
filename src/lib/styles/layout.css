@@ -23,6 +23,10 @@
 .l-prose img { border-radius: var(--radius-md); }
 .l-prose blockquote { border-left: 2px solid var(--line-strong); padding-left: var(--space-4); color: var(--ink-soft); }
 
+/* Google review link under the footer socials */
+.tnl-footer__col a.tnl-footer__review { gap: var(--space-2); margin-top: var(--space-4); font-weight: 500; }
+.tnl-footer__review .tnl-icon { width: 16px; height: 16px; color: var(--accent); }
+
 /* About page story: each `### *year* title` plus its paragraph is a step on a vertical timeline;
    what follows the `---` is the closing statement. */
 .tnl-story > h2 { margin-top: 0; }
@@ -54,6 +58,8 @@
 /* upstream: tap targets of at least 24 × 24 px (WCAG 2.5.8) for text links outside running text */
 .tnl-textlink { min-height: 24px; }
 .tnl-contact__row a, .tnl-footer__col a { display: inline-flex; align-items: center; min-height: 24px; }
+/* The rule above replaces the social circles' grid centring; centre the icon again. */
+.tnl-footer__col .tnl-socials a { justify-content: center; }
 .tnl-header__phone { display: inline-flex; align-items: center; min-height: 24px; }
 
 /* upstream: the [1] index in an Olive section is highlight (#c9e0a4) on olive-600 at 14px,
